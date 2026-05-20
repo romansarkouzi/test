@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Homepage – IPTV Smarters Pro -->
+  <url>
+    <loc>https://pluton-iptv.com/</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Installation Guide – IPTV Smarters Pro -->
+  <url>
+    <loc>https://pluton-iptv.com/installation.html</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Features – Smarters Pro IPTV -->
+  <url>
+    <loc>https://pluton-iptv.com/fonctionnalites.html</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pricing – Abonnement IPTV Smarters -->
+  <url>
+    <loc>https://pluton-iptv.com/tarifs.html</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- FAQ – IPTV Smarters Player -->
+  <url>
+    <loc>https://pluton-iptv.com/faq.html</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://pluton-iptv.com/contact.html</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Blog Index -->
+  <url>
+    <loc>https://pluton-iptv.com/blog/</loc>
+    <lastmod>2025-05-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Article 1 – Installer IPTV Smarters Pro -->
+  <url>
+    <loc>https://pluton-iptv.com/blog/installer-iptv-smarters-pro.html</loc>
+    <lastmod>2025-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Article 2 – IPTV Smarters Pro Firestick -->
+  <url>
+    <loc>https://pluton-iptv.com/blog/iptv-smarters-pro-firestick.html</loc>
+    <lastmod>2025-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog Article 3 – Meilleur Abonnement IPTV Smarters 2025 -->
+  <url>
+    <loc>https://pluton-iptv.com/blog/meilleur-abonnement-iptv-2025.html</loc>
+    <lastmod>2025-03-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog Article 4 – IPTV Smarters Pro Smart TV -->
+  <url>
+    <loc>https://pluton-iptv.com/blog/iptv-smarters-pro-smart-tv.html</loc>
+    <lastmod>2025-03-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
