@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO PRIMARY -->
+  <title>Contact Pluton IPTV – Support IPTV Smarters Pro 24h/24 | Pluton IPTV</title>
+  <meta name="description" content="Contactez le support Pluton IPTV 24h/24 via WhatsApp, Telegram ou email. Assistance IPTV Smarters Pro, problèmes de connexion, commandes et test gratuit 24h." />
+  <meta name="keywords" content="contact Pluton IPTV, support IPTV Smarters Pro, aide IPTV, WhatsApp IPTV, Telegram IPTV, support pluton iptv 24h" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Pluton IPTV" />
+  <link rel="canonical" href="https://pluton-iptv.com/contact.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pluton-iptv.com/contact.html" />
+  <meta property="og:title" content="Contact Pluton IPTV – Support 24h/24 7j/7" />
+  <meta property="og:description" content="Notre équipe support Pluton IPTV est disponible 24h/24 via WhatsApp et Telegram. Réponse garantie en moins de 15 minutes." />
+  <meta property="og:image" content="https://pluton-iptv.com/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact Pluton IPTV – Support IPTV Smarters Pro 24/7" />
+  <meta name="twitter:description" content="Support Pluton IPTV disponible 24h/24 via WhatsApp, Telegram ou email. Réponse en moins de 15 minutes." />
+
+  <!-- JSON-LD Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Pluton IPTV",
+    "url": "https://pluton-iptv.com",
+    "description": "Service IPTV premium avec 20 000+ chaînes HD/4K, compatible IPTV Smarters Pro.",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "availableLanguage": "French",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== CONTACT PAGE SPECIFIC ===== */
+    .page-hero {
+      background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(124,58,237,.22) 0%, transparent 65%), var(--dark);
+      padding: 80px 0 60px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .breadcrumb {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      font-size: .8rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .breadcrumb a { color: var(--purple-400); }
+    .breadcrumb a:hover { color: var(--purple-300); }
+    .page-hero h1 {
+      font-size: clamp(1.8rem, 4.5vw, 3rem);
+      font-weight: 900;
+      letter-spacing: -.5px;
+      margin-bottom: 20px;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .page-hero p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Contact cards */
+    .contact-section { padding: 100px 0; background: var(--dark); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      max-width: 900px;
+      margin: 0 auto 60px;
+    }
+    .contact-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px 30px;
+      text-align: center;
+      transition: all .3s;
+      position: relative;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .contact-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .contact-card.whatsapp-card::before { background: linear-gradient(90deg, #25D366, #128C7E); }
+    .contact-card.telegram-card::before { background: linear-gradient(90deg, #229ED9, #0088cc); }
+    .contact-card.email-card::before { background: linear-gradient(90deg, #7c3aed, #a78bfa); }
+    .contact-card:hover { transform: translateY(-6px); }
+    .contact-card.whatsapp-card:hover { border-color: rgba(37,211,102,.4); box-shadow: 0 8px 32px rgba(37,211,102,.2); }
+    .contact-card.telegram-card:hover { border-color: rgba(34,158,217,.4); box-shadow: 0 8px 32px rgba(34,158,217,.2); }
+    .contact-card.email-card:hover { border-color: rgba(124,58,237,.4); box-shadow: 0 0 40px rgba(124,58,237,.25); }
+    .contact-card:hover::before { opacity: 1; }
+    .contact-icon { font-size: 2.8rem; margin-bottom: 20px; }
+    .contact-card h2 { font-size: 1.25rem; font-weight: 900; margin-bottom: 10px; }
+    .contact-card p { font-size: .9rem; color: var(--text-muted); margin-bottom: 20px; }
+    .contact-availability {
+      display: inline-block;
+      background: rgba(16,185,129,.12);
+      border: 1px solid rgba(16,185,129,.25);
+      color: #6ee7b7;
+      font-size: .75rem;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+    }
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: .9rem;
+      transition: all .2s;
+    }
+    .contact-btn.whatsapp-btn { background: #25D366; color: #fff; }
+    .contact-btn.whatsapp-btn:hover { background: #20bd5a; }
+    .contact-btn.telegram-btn { background: #229ED9; color: #fff; }
+    .contact-btn.telegram-btn:hover { background: #1a8fc2; }
+    .contact-btn.email-btn { background: linear-gradient(135deg, #7c3aed, #a78bfa); color: #fff; }
+    .contact-btn.email-btn:hover { opacity: .9; }
+
+    /* Hours section */
+    .hours-section { padding: 60px 0; background: var(--dark-2); }
+    .hours-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 48px 40px;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .hours-box h2 { font-size: 1.6rem; font-weight: 900; margin-bottom: 12px; }
+    .hours-box p { color: var(--text-muted); margin-bottom: 32px; }
+    .hours-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+    }
+    .hour-item {
+      background: rgba(124,58,237,.08);
+      border: 1px solid rgba(124,58,237,.15);
+      border-radius: 12px;
+      padding: 20px 16px;
+    }
+    .hour-item .day { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); margin-bottom: 6px; }
+    .hour-item .time { font-size: 1.1rem; font-weight: 900; color: var(--purple-300); }
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16,185,129,.1);
+      border: 1px solid rgba(16,185,129,.2);
+      color: #6ee7b7;
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-size: .85rem;
+      font-weight: 700;
+      margin-top: 28px;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: pulse-dot 1.5s ease-in-out infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .5; transform: scale(.8); }
+    }
+
+    /* Contact form */
+    .form-section { padding: 100px 0; background: var(--dark); }
+    .form-container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 48px 40px;
+    }
+    .form-container h2 { font-size: 1.5rem; font-weight: 900; margin-bottom: 8px; }
+    .form-container .form-sub { color: var(--text-muted); font-size: .9rem; margin-bottom: 32px; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label {
+      display: block;
+      font-size: .8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: var(--dark);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: .9rem;
+      transition: border-color .2s;
+      outline: none;
+      resize: vertical;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--purple-600);
+      box-shadow: 0 0 0 3px rgba(124,58,237,.12);
+    }
+    .form-group select { cursor: pointer; }
+    .form-group textarea { min-height: 140px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-submit {
+      width: 100%;
+      background: linear-gradient(135deg, #7c3aed, #a78bfa);
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      padding: 15px 32px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .25s;
+      margin-top: 8px;
+      font-family: 'Inter', sans-serif;
+    }
+    .form-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(124,58,237,.45);
+    }
+    .form-note {
+      text-align: center;
+      font-size: .8rem;
+      color: var(--text-muted);
+      margin-top: 16px;
+    }
+
+    /* Response time */
+    .response-section { padding: 80px 0; background: var(--dark-2); }
+    .response-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .response-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .response-icon { font-size: 2rem; margin-bottom: 12px; }
+    .response-time { font-size: 1.6rem; font-weight: 900; background: linear-gradient(135deg, #a78bfa, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 6px; }
+    .response-card h3 { font-size: .9rem; font-weight: 700; margin-bottom: 6px; }
+    .response-card p { font-size: .8rem; color: var(--text-muted); }
+
+    /* nav active */
+    .nav-links a.active { color: #fff; }
+
+    @media (max-width: 768px) {
+      .form-row { grid-template-columns: 1fr; }
+      .form-container { padding: 32px 24px; }
+      .hours-box { padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="top">
+  <nav class="nav container">
+    <a href="index.html" class="logo" aria-label="Pluton IPTV - Accueil">
+      <svg class="logo-svg" viewBox="0 0 220 55" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pluton IPTV logo">
+        <circle cx="27" cy="27" r="18" fill="url(#planetGrad)"/>
+        <ellipse cx="27" cy="27" rx="26" ry="8" fill="none" stroke="url(#ringGrad)" stroke-width="3" transform="rotate(-20 27 27)"/>
+        <circle cx="10" cy="8" r="1.5" fill="#a78bfa"/>
+        <circle cx="48" cy="6" r="1" fill="#818cf8"/>
+        <circle cx="55" cy="20" r="1.2" fill="#c4b5fd"/>
+        <text x="62" y="23" font-family="Inter,sans-serif" font-weight="900" font-size="20" fill="#ffffff" letter-spacing="1">PLUTON</text>
+        <text x="63" y="42" font-family="Inter,sans-serif" font-weight="400" font-size="13" fill="#a78bfa" letter-spacing="4">IPTV</text>
+        <defs>
+          <radialGradient id="planetGrad" cx="40%" cy="35%">
+            <stop offset="0%" stop-color="#7c3aed"/>
+            <stop offset="100%" stop-color="#1e1b4b"/>
+          </radialGradient>
+          <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#a78bfa"/>
+            <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="installation.html">Installation</a></li>
+      <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+      <li><a href="tarifs.html">Tarifs</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="blog/index.html">Blog</a></li>
+      <li><a href="tarifs.html" class="btn btn-nav">Commander</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="index.html">Accueil</a>
+      <span>&#8250;</span>
+      <span>Contact</span>
+    </nav>
+    <h1>Contactez Notre <span class="gradient-text">Support Pluton IPTV</span></h1>
+    <p>Notre équipe est disponible <strong>24h/24, 7j/7</strong> pour vous aider avec votre abonnement IPTV Smarters Pro, une question technique ou une nouvelle commande.</p>
+  </div>
+</section>
+
+<!-- ===== CONTACT CARDS ===== -->
+<section class="contact-section" id="nous-contacter">
+  <div class="container">
+    <h2 class="section-title">Choisissez votre <span class="gradient-text">Canal de Contact</span></h2>
+    <p class="section-sub">Trois moyens de nous joindre – réponse garantie quelle que soit l'heure.</p>
+    <div class="contact-grid">
+
+      <a href="https://wa.me/VOTRE_NUMERO" target="_blank" rel="noopener noreferrer" class="contact-card whatsapp-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="44" fill="#25D366" style="margin:0 auto;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.847L0 24l6.347-1.508A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.375l-.358-.213-3.768.895.952-3.68-.235-.378A9.818 9.818 0 1112 21.818z"/></svg>
+        </div>
+        <h2>WhatsApp</h2>
+        <span class="contact-availability">&#128994; Disponible 24h/24</span>
+        <p>Contactez-nous directement sur WhatsApp pour une réponse rapide. Idéal pour les commandes, tests gratuits et support technique.</p>
+        <span class="contact-btn whatsapp-btn">&#128241; Ouvrir WhatsApp</span>
+      </a>
+
+      <a href="https://t.me/VOTRE_TELEGRAM" target="_blank" rel="noopener noreferrer" class="contact-card telegram-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" width="44" fill="#229ED9" style="margin:0 auto;"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-2.018 9.51c-.148.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L6.512 14.49l-2.946-.921c-.64-.203-.653-.64.136-.948l11.491-4.43c.533-.194 1.001.131.869.057z"/></svg>
+        </div>
+        <h2>Telegram</h2>
+        <span class="contact-availability">&#128994; Disponible 24h/24</span>
+        <p>Rejoignez notre canal Telegram pour les mises à jour, les promotions et l'assistance. Canal de communication privilégié.</p>
+        <span class="contact-btn telegram-btn">&#128232; Ouvrir Telegram</span>
+      </a>
+
+      <a href="mailto:support@pluton-iptv.com" class="contact-card email-card">
+        <div class="contact-icon">&#128140;</div>
+        <h2>Email</h2>
+        <span class="contact-availability" style="background:rgba(124,58,237,.12);border-color:rgba(124,58,237,.2);color:var(--purple-300);">&#128337; Réponse sous 2h</span>
+        <p>Envoyez-nous un email pour les demandes détaillées, les factures ou les problèmes nécessitant des captures d'écran.</p>
+        <span class="contact-btn email-btn">&#9993;&#65039; Envoyer un email</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SUPPORT HOURS ===== -->
+<section class="hours-section" id="horaires">
+  <div class="container">
+    <div class="hours-box">
+      <h2>Horaires du <span class="gradient-text">Support Pluton IPTV</span></h2>
+      <p>Notre équipe de support technique est opérationnelle tous les jours de l'année pour vous assister avec IPTV Smarters Pro et votre abonnement Pluton IPTV.</p>
+      <div class="hours-grid">
+        <div class="hour-item">
+          <div class="day">Lundi – Vendredi</div>
+          <div class="time">24h/24</div>
+        </div>
+        <div class="hour-item">
+          <div class="day">Samedi</div>
+          <div class="time">24h/24</div>
+        </div>
+        <div class="hour-item">
+          <div class="day">Dimanche</div>
+          <div class="time">24h/24</div>
+        </div>
+        <div class="hour-item">
+          <div class="day">Jours fériés</div>
+          <div class="time">24h/24</div>
+        </div>
+      </div>
+      <div class="live-badge">
+        <span class="live-dot"></span>
+        Support en ligne maintenant
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT FORM ===== -->
+<section class="form-section" id="formulaire">
+  <div class="container">
+    <h2 class="section-title">Envoyer un <span class="gradient-text">Message</span></h2>
+    <p class="section-sub">Remplissez le formulaire ci-dessous. Notre équipe vous répondra dans les plus brefs délais.</p>
+    <div class="form-container">
+      <h2>Formulaire de Contact</h2>
+      <p class="form-sub">Pour une réponse plus rapide, privilégiez WhatsApp ou Telegram. Ce formulaire est destiné aux demandes détaillées.</p>
+      <form action="#" method="post" onsubmit="handleFormSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">Prénom *</label>
+            <input type="text" id="first-name" name="first_name" placeholder="Votre prénom" required autocomplete="given-name" />
+          </div>
+          <div class="form-group">
+            <label for="last-name">Nom</label>
+            <input type="text" id="last-name" name="last_name" placeholder="Votre nom" autocomplete="family-name" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Adresse email *</label>
+          <input type="email" id="email" name="email" placeholder="votre@email.com" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="subject">Sujet *</label>
+          <select id="subject" name="subject" required>
+            <option value="" disabled selected>Sélectionnez un sujet</option>
+            <option value="commande">Nouvelle commande / Abonnement</option>
+            <option value="test">Demande de test gratuit 24h</option>
+            <option value="technique">Problème technique IPTV Smarters Pro</option>
+            <option value="configuration">Aide à la configuration</option>
+            <option value="renouvellement">Renouvellement d'abonnement</option>
+            <option value="facture">Facture / Paiement</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" placeholder="Décrivez votre demande en détail. Indiquez votre appareil (Android, iOS, Firestick, Smart TV...) si vous avez un problème technique." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">&#9993;&#65039; Envoyer le message</button>
+        <p class="form-note">&#128274; Vos données sont confidentielles et ne sont jamais partagées avec des tiers.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESPONSE TIME ===== -->
+<section class="response-section" id="delai-reponse">
+  <div class="container">
+    <h2 class="section-title">Délais de <span class="gradient-text">Réponse Garantis</span></h2>
+    <p class="section-sub">Nous nous engageons à vous répondre rapidement quelle que soit votre demande.</p>
+    <div class="response-grid">
+
+      <div class="response-card">
+        <div class="response-icon">
+          <svg viewBox="0 0 24 24" width="32" fill="#25D366" style="margin:0 auto;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.847L0 24l6.347-1.508A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.375l-.358-.213-3.768.895.952-3.68-.235-.378A9.818 9.818 0 1112 21.818z"/></svg>
+        </div>
+        <div class="response-time">&lt; 5 min</div>
+        <h3>WhatsApp</h3>
+        <p>Réponse quasi-instantanée pour toute demande urgente.</p>
+      </div>
+
+      <div class="response-card">
+        <div class="response-icon">
+          <svg viewBox="0 0 24 24" width="32" fill="#229ED9" style="margin:0 auto;"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-2.018 9.51c-.148.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L6.512 14.49l-2.946-.921c-.64-.203-.653-.64.136-.948l11.491-4.43c.533-.194 1.001.131.869.057z"/></svg>
+        </div>
+        <div class="response-time">&lt; 10 min</div>
+        <h3>Telegram</h3>
+        <p>Réponse rapide pour commandes et assistance technique.</p>
+      </div>
+
+      <div class="response-card">
+        <div class="response-icon">&#9993;&#65039;</div>
+        <div class="response-time">&lt; 2h</div>
+        <h3>Email</h3>
+        <p>Réponse sous 2 heures pour les demandes par email.</p>
+      </div>
+
+      <div class="response-card">
+        <div class="response-icon">&#128203;</div>
+        <div class="response-time">&lt; 4h</div>
+        <h3>Formulaire</h3>
+        <p>Réponse sous 4 heures pour les demandes via formulaire.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq" id="faq" style="background:var(--dark);">
+  <div class="container">
+    <h2 class="section-title">Questions <span class="gradient-text">Support</span></h2>
+    <div class="faq-list">
+
+      <details class="faq-item">
+        <summary>Comment obtenir un test gratuit de Pluton IPTV ?</summary>
+        <p>Pour obtenir un <strong>test gratuit de 24h</strong>, contactez-nous simplement via <a href="https://wa.me/VOTRE_NUMERO" target="_blank" rel="noopener" style="color:var(--purple-400);">WhatsApp</a> ou <a href="https://t.me/VOTRE_TELEGRAM" target="_blank" rel="noopener" style="color:var(--purple-400);">Telegram</a>. Précisez votre appareil (Android, iOS, Firestick, Smart TV...) et nous vous envoyons une ligne de test en quelques minutes. Aucune carte bancaire requise.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Je n'ai pas reçu mes identifiants Pluton IPTV après le paiement – que faire ?</summary>
+        <p>Si vous n'avez pas reçu vos identifiants dans les <strong>15 minutes</strong> suivant votre paiement, contactez-nous immédiatement via WhatsApp en précisant votre nom et la méthode de paiement utilisée. Nous envoyons manuellement vos accès <strong>Pluton IPTV</strong> dans les 5 minutes suivant votre message.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Comment renouveler mon abonnement Pluton IPTV avant son expiration ?</summary>
+        <p>Pour renouveler votre abonnement <strong>Pluton IPTV</strong>, contactez-nous via WhatsApp ou Telegram en précisant votre nom d'utilisateur et le forfait souhaité. Nous pouvons prolonger votre ligne existante sans interruption de service. Voir <a href="tarifs.html" style="color:var(--purple-400);">nos tarifs</a> pour les offres disponibles.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="index.html" class="logo logo-footer" aria-label="Pluton IPTV">
+      <svg viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg" width="140">
+        <circle cx="20" cy="20" r="13" fill="url(#pg2)"/>
+        <ellipse cx="20" cy="20" rx="19" ry="6" fill="none" stroke="#a78bfa" stroke-width="2" transform="rotate(-20 20 20)" opacity="0.7"/>
+        <text x="44" y="17" font-family="Inter,sans-serif" font-weight="900" font-size="15" fill="#fff">PLUTON</text>
+        <text x="45" y="31" font-family="Inter,sans-serif" font-weight="400" font-size="10" fill="#a78bfa" letter-spacing="3">IPTV</text>
+        <defs>
+          <radialGradient id="pg2" cx="40%" cy="35%">
+            <stop offset="0%" stop-color="#7c3aed"/>
+            <stop offset="100%" stop-color="#1e1b4b"/>
+          </radialGradient>
+        </defs>
+      </svg>
+    </a>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Accueil</a>
+      <a href="installation.html">Installation</a>
+      <a href="fonctionnalites.html">Fonctionnalités</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="blog/index.html">Blog</a>
+    </nav>
+    <p class="footer-kw">
+      <a href="index.html">Pluton IPTV</a> &#183;
+      <a href="contact.html">Support IPTV</a> &#183;
+      <a href="tarifs.html">Abonnement IPTV</a> &#183;
+      <a href="installation.html">IPTV Smarters Pro</a>
+    </p>
+    <p class="footer-copy">&copy; 2025 Pluton IPTV – Tous droits réservés. Ce site est à titre informatif uniquement.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = '&#10003; Message envoyé !';
+    btn.style.background = '#16a34a';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = '&#9993;&#65039; Envoyer le message';
+      btn.style.background = '';
+      btn.disabled = false;
+      e.target.reset();
+    }, 3000);
+  }
+</script>
+</body>
+</html>
